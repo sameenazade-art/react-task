@@ -1,0 +1,42 @@
+a{
+    text-decoration: none;
+}
+
+footer{
+    background-color: rgb(30, 41, 59);
+    padding: 48px 24px 24px;
+}
+
+.my-footer{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 40px;
+    padding-bottom: 32px;
+    max-width: 1100px;
+    margin: 0 auto;
+    border-bottom: 1px solid rgb(51, 65, 85);
+}
+
+.address{
+    text-align: center;
+    margin-top: 20px;
+    font-size: 12px;
+}
+
+.address, .box a{
+    color: rgb(148, 163, 184);
+}
+
+.box{
+    font-size: 15px;
+    color: #fff;
+}
+
+.box div{
+    margin: 8px 0;
+    font-size: 13px;
+}
+
+.box .email{
+    margin-top: 16px;
+}

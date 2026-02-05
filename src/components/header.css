@@ -1,0 +1,30 @@
+.my-header{
+    background-color: rgb(30, 41, 59);
+}
+
+h1{
+    font-size: 22px;
+}
+
+h1, .cart{
+    color: #fff;
+}
+
+.boxContainer{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+}
+
+.nav-bar{
+    display: flex;
+    gap: 28px;
+    color: rgb(148, 163, 184);
+    font-size: 14px;
+    list-style: none;
+}
+
+.nav-bar, .cart{
+    cursor: pointer;
+}
